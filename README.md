@@ -1,7 +1,17 @@
 # Advanced-Programming-Summative-May-6th
-Purpose: The software is a command line prototype for ingesting pipeline metadata and raising alerts.
+# Purpose
+The software is a command line prototype for ingesting pipeline metadata and raising alerts.
+As the application is a prototype it uses JSON file storage for simplicity and to test the application works.
+At the current stage this application is not ideal for large volumes of pipeline data.
 
+# Requirements
+The application was developed using python 3.
+The application only uses standard python modules so no external packages need to be installed.
 
+# How to Run
+1) Clone or download the repository
+2) Open the project folder in the terminal
+3) Run the main application (main.py)
 
 # Features
 - Logging pipeline runs
@@ -10,6 +20,9 @@ Purpose: The software is a command line prototype for ingesting pipeline metadat
 - View all runs that exceeded the defined threshold
 - An alert dashboard which covers failed runs, runtime breaches and repeated failures within a 24 hour rolling window
 - List every unique pipeline that is stored
+
+# Storage
+Pipelines are stored locally in data/pipeline_runs.json, if this folder does not exist, the application will create the folder when a run is logged
 
 
 # Structure
