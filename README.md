@@ -22,3 +22,6 @@ Purpose: The software is a command line prototype for ingesting pipeline metadat
 - testing_validation.py: Unit tests for validation
 - testing_monitoring.py: Unit tests for monitoring 
 
+# Code References
+Wei, C., Xiao, L., Yu, T., Wong, S. and Clune, A., 2025. How do developers structure unit test cases? an empirical analysis of the aaa pattern in open source projects. IEEE Transactions on Software Engineering, 51(4), pp.1007-1038.
+
